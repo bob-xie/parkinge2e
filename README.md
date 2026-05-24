@@ -98,3 +98,5 @@ You can modify the training configuration in `./config/training_real.yaml`.
 
 ## 5. License
 The source code is released under [GPLv3](http://www.gnu.org/licenses/) license.
+
+本代码来源于：https://github.com/qintonguav/ParkingE2E
